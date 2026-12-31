@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 2026-12-26
+Last updated: 2026-12-31
 
 ## Now
 
@@ -230,6 +230,7 @@ Tested in the practice VM: the rules return after a restart, and stopping Docker
 
 ## Done
 
+- `README.md`: an overview for people who open the public repo. Claude wrote it on 2026-12-31.
 - `host/disk.sh`: ran on the VPS on 2026-12-24. The 100 GB disk is now 4 GB swap (`forever-swap`) and 96 GB btrfs (`forever-data`) at `/mnt/forever`, both in `/etc/fstab`. The old file is saved on the VPS as `/etc/fstab.before-forever`. No container restarted, and `health.sh` was clean afterwards. It refuses to run again. Not yet tested on the VPS: mounting after a restart, which the pending reboot will show.
 
   To test it in the practice VM, from the repo root:
